@@ -1,0 +1,133 @@
+.progressWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progressContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progressSvg {
+  display: block;
+}
+
+.progressCircle {
+  transition: stroke-dasharray 0.5s ease;
+}
+
+.progressLabel {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.percent {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.warningLabel {
+  font-size: 0.625rem;
+  color: var(--color-danger);
+  font-weight: 500;
+}
+
+.sm .progressSvg {
+  width: 60px;
+  height: 60px;
+}
+
+.md .progressSvg {
+  width: 100px;
+  height: 100px;
+}
+
+.lg .progressSvg {
+  width: 150px;
+  height: 150px;
+}
+
+.sm .percent {
+  font-size: 0.75rem;
+}
+
+.md .percent {
+  font-size: 1rem;
+}
+
+.lg .percent {
+  font-size: 1.5rem;
+}
+
+.budgetCard {
+  background-color: var(--color-surface);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.budgetHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.budgetCategory {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.budgetIcon {
+  font-size: 1.25rem;
+}
+
+.budgetName {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.budgetInfo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.budgetAmount {
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+}
+
+.spent {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.separator {
+  color: var(--color-text-secondary);
+}
+
+.total {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.remaining {
+  font-size: 0.75rem;
+  color: var(--color-success);
+}
+
+.overBudget {
+  color: var(--color-danger);
+}

@@ -1,0 +1,10 @@
+{
+  "name": "售前解决方案分析",
+  "short_name": "PreSales",
+  "description": "售前解决方案工程师专用应用",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#2563EB",
+  "icons": []
+}

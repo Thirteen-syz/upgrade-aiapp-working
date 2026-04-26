@@ -1,0 +1,71 @@
+.statisticsPage {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.periodSelector {
+  padding: 1rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.periodSelector > * {
+  width: 150px;
+}
+
+.summaryCards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+@media (max-width: 768px) {
+  .summaryCards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.summaryCard {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.summaryLabel {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.summaryValue {
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.summaryValue.income {
+  color: var(--color-success);
+}
+
+.summaryValue.expense {
+  color: var(--color-danger);
+}
+
+.chartsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .chartsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.emptyChart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 250px;
+  color: var(--color-text-secondary);
+}
